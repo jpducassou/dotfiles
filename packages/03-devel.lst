@@ -9,3 +9,6 @@ jq
 libxml2-utils
 xmlstarlet
 colordiff
+# IA sandboxing
+bubblewrap
+socat
